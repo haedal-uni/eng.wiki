@@ -3,14 +3,10 @@
 
 <br><br>
 
-## User
-사용자 정보
+## 단어 학습하기
+![image](https://github.com/user-attachments/assets/39124f21-a489-4186-85e7-ea35ed0bf3f1)
 
-<br><br>
-
-## Study
-사용자가 공부한 word_id 목록, user_id
-
+User와 Study(사용자가 학습한 데이터 저장) 추가
 
 <br><br>
 
