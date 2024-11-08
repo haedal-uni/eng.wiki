@@ -4,7 +4,7 @@
 <br><br>
 
 ## 단어 학습하기
-![image](https://github.com/user-attachments/assets/39124f21-a489-4186-85e7-ea35ed0bf3f1)
+![image](https://github.com/user-attachments/assets/cbcb113b-8953-47d1-a41e-d0d9ede16f42)
 
 User와 Study(사용자가 학습한 데이터 저장) 추가
 
