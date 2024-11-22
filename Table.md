@@ -4,7 +4,8 @@
 <br><br>
 
 ## 단어 학습하기
-<img src = https://github.com/user-attachments/assets/d2158a7a-2cf5-488d-a1b2-604eec198515 width="95%">   
+
+![image](https://github.com/user-attachments/assets/6684a4ab-4640-49f5-b3ad-9ff1fda71973)
 
 User와 Study(사용자가 학습한 데이터 저장) 추가
 
