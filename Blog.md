@@ -1,4 +1,4 @@
-## 코드 작성 과정, 오류들을 정리해서 작성한 [blog](https://haedal-uni.github.io/) 글 모음집.
+## 코드 작성 과정, 오류 해결 과정을 정리해서 작성한 [blog](https://haedal-uni.github.io/) 글 모음집.
 
 <br>
 
