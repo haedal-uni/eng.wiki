@@ -2,14 +2,16 @@
 
 <br>
 
-### 데이터 저장
+### Excel
+#### 데이터 저장
 엑셀에 저장된 데이터를 가지고 db에 저장하는 과정 정리
 
 [DB 저장하기](https://haedal-uni.github.io/posts/DB-%EC%A0%80%EC%9E%A5%ED%95%98%EA%B8%B0/)        
 
 <br><br>
 
-### 단어 학습하기 기능 구현 
+### Study
+#### 단어 학습하기 기능 구현 
 
 [단어 학습하기](https://haedal-uni.github.io/posts/%EB%8B%A8%EC%96%B4-%ED%95%99%EC%8A%B5%ED%95%98%EA%B8%B0/)
 
