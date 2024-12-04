@@ -37,6 +37,7 @@
 
 ### Quiz
 #### Quiz 저장하기
+Batch Insert로 저장
 
 [Quiz 저장하기](https://haedal-uni.github.io/posts/Quiz-%EC%A0%80%EC%9E%A5%ED%95%98%EA%B8%B0/)
 
