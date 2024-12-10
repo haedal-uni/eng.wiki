@@ -46,3 +46,6 @@ Batch Insert로 저장
 <br><br>
 
 ### Quiz 조회하기
+`ORDER BY RAND()` 대신 `ROW_NUMBER()`를 활용해 id의 비연속성 문제 해결과 랜덤 형식의 퀴즈 출제 : [Quiz 조회하기](https://haedal-uni.github.io/posts/Quiz-%EC%A1%B0%ED%9A%8C%ED%95%98%EA%B8%B0/)     
+
+빈칸 채우기 문제에서 단어의 변형이 예문에 포함된 경우 빈칸이 아닌 단어 그대로 출력되는 문제 : [Levenshtein distance를 활용한 빈칸 채우기](https://haedal-uni.github.io/posts/Levenshtein-distance%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-%EB%B9%88%EC%B9%B8-%EC%B1%84%EC%9A%B0%EA%B8%B0/)        
