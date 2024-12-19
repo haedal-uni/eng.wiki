@@ -11,5 +11,5 @@ User와 Study(사용자가 학습한 데이터 저장) 추가
 
 <br><br>
 
-## Wrong
-사용자가 퀴즈를 풀어서 틀린 word_id 목록, user_id
+## Quiz
+![image](https://github.com/user-attachments/assets/256b828c-b90c-4f22-954d-4b87cc6d10d3)
