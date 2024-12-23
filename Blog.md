@@ -50,8 +50,16 @@ Batch Insert로 저장
 
 [Quiz 조회하기](https://haedal-uni.github.io/posts/Quiz-%EC%A1%B0%ED%9A%8C%ED%95%98%EA%B8%B0/)     
 
-<br>
+<br><br>  
 
+### 문제 수정 : Levenshtein distance
 빈칸 채우기 문제에서 단어의 변형이 예문에 포함된 경우 빈칸이 아닌 단어 그대로 출력되는 문제 
 
-[Levenshtein distance를 활용한 빈칸 채우기](https://haedal-uni.github.io/posts/Levenshtein-distance%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-%EB%B9%88%EC%B9%B8-%EC%B1%84%EC%9A%B0%EA%B8%B0/)        
+[Levenshtein distance를 활용한 빈칸 채우기](https://haedal-uni.github.io/posts/Levenshtein-distance%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-%EB%B9%88%EC%B9%B8-%EC%B1%84%EC%9A%B0%EA%B8%B0/)   
+
+<br><br>  
+
+### Quiz 정답 체크
+사용자가 퀴즈에서 정답을 한번에 맞췄을 경우 db에 정답 상태(correct=true)를 저장
+
+[Quiz 정답 체크](https://haedal-uni.github.io/posts/Quiz-%EC%A0%95%EB%8B%B5-%EC%B2%B4%ED%81%AC/)         
