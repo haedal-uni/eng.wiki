@@ -13,3 +13,8 @@ User와 Study(사용자가 학습한 데이터 저장) 추가
 
 ## Quiz
 ![image](https://github.com/user-attachments/assets/256b828c-b90c-4f22-954d-4b87cc6d10d3)
+
+<br><br>
+
+## MyPage
+![image](https://github.com/user-attachments/assets/3b2c9bdf-6ed4-407a-b80d-515fafe96095)
