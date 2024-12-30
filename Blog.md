@@ -63,3 +63,13 @@ Batch Insert로 저장
 사용자가 퀴즈에서 정답을 한번에 맞췄을 경우 db에 정답 상태(correct=true)를 저장
 
 [Quiz 정답 체크](https://haedal-uni.github.io/posts/Quiz-%EC%A0%95%EB%8B%B5-%EC%B2%B4%ED%81%AC/)         
+
+
+<br><br> 
+
+## MyPage
+학습 시간 및 풀이 시간, 학습 레벨 시각화
+
+[MyPage](https://haedal-uni.github.io/posts/MyPage/)   
+
+<br><br> 
