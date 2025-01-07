@@ -73,3 +73,7 @@ Batch Insert로 저장
 [MyPage](https://haedal-uni.github.io/posts/MyPage/)   
 
 <br><br> 
+
+## 검색어 자동 완성
+
+<br><br> 
