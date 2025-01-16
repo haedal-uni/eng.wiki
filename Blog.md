@@ -75,5 +75,8 @@ Batch Insert로 저장
 <br><br> 
 
 ## 검색어 자동 완성
+redis cache를 이용해 검색어에 맞는 단어와 뜻 조회
+
+[검색어 자동 완성](https://haedal-uni.github.io/posts/%EA%B2%80%EC%83%89%EC%96%B4-%EC%9E%90%EB%8F%99%EC%99%84%EC%84%B1/)
 
 <br><br> 
