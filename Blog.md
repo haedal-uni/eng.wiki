@@ -37,6 +37,13 @@
 
 <br><br>
 
+### TTS(Text to Speech)
+영어 학습 시 예문을 음성으로 들을 수 있도록 TTS 적용
+
+[Text to speech](https://haedal-uni.github.io/posts/Text-to-Speech/)
+
+<br><br>
+
 ## Quiz
 ### Quiz 저장하기
 Batch Insert로 저장
