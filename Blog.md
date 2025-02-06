@@ -74,9 +74,24 @@ Batch Insert로 저장
 
 <br><br> 
 
+### 차트 이미지로 띄우기
+
+[Python을 활용한 파이차트 이미지 생성](https://haedal-uni.github.io/posts/Python%EC%9D%84-%ED%99%9C%EC%9A%A9%ED%95%9C-%ED%8C%8C%EC%9D%B4%EC%B0%A8%ED%8A%B8-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EC%83%9D%EC%84%B1/)   
+
+
+<br><br> 
+
 ## 검색어 자동 완성
 redis cache를 이용해 검색어에 맞는 단어와 뜻 조회
 
 [검색어 자동 완성](https://haedal-uni.github.io/posts/%EA%B2%80%EC%83%89%EC%96%B4-%EC%9E%90%EB%8F%99%EC%99%84%EC%84%B1/)
 
 <br><br> 
+
+
+## 챗봇 구현
+Python-SocketIO와 NLTK를 사용한 챗봇 구현
+
+[Socketio와 nltk를 사용한 챗봇 구현](https://haedal-uni.github.io/posts/SocketIO%EC%99%80-NLTK%EB%A5%BC-%EC%82%AC%EC%9A%A9%ED%95%9C-%EC%B1%97%EB%B4%87-%EA%B5%AC%ED%98%84/)
+
+
