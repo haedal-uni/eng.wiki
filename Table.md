@@ -18,3 +18,9 @@ User와 Study(사용자가 학습한 데이터 저장) 추가
 
 ## MyPage
 ![image](https://github.com/user-attachments/assets/3b2c9bdf-6ed4-407a-b80d-515fafe96095)
+
+
+<br><br>
+
+## with AI
+<img src="https://github.com/user-attachments/assets/dff5fcbe-fe9d-426e-864a-794a70877deb" />
