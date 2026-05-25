@@ -101,4 +101,14 @@ Python-SocketIO와 NLTK를 사용한 챗봇 구현
 
 [Socketio와 nltk를 사용한 챗봇 구현](https://haedal-uni.github.io/posts/SocketIO%EC%99%80-NLTK%EB%A5%BC-%EC%82%AC%EC%9A%A9%ED%95%9C-%EC%B1%97%EB%B4%87-%EA%B5%AC%ED%98%84/)
 
+<br><br> 
 
+
+## AI 활용
+
+<img src="https://github.com/user-attachments/assets/2cf5c796-f73e-4826-89a0-cad4ff6c87a5" width="50%"/>
+
+[사용자 패턴 분석](https://haedal-uni.github.io/posts/%EC%82%AC%EC%9A%A9%EC%9E%90-%ED%95%99%EC%8A%B5-%ED%8C%A8%ED%84%B4-%EB%B6%84%EC%84%9D/)
+
+
+<br><br> 
