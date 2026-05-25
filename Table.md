@@ -24,5 +24,4 @@ User와 Study(사용자가 학습한 데이터 저장) 추가
 
 ## with AI
 
-<img src="https://github.com/user-attachments/assets/ffed21a0-60ab-45ef-ad12-8a7d0e9be607" />
-
+<img src="https://github.com/user-attachments/assets/c3f8c732-53b9-4a7e-817c-8c083fe3eb83" />
