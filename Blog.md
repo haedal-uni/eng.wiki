@@ -54,6 +54,8 @@ Batch Insert로 저장
 
 ### Quiz 조회하기
 
+`ORDER BY RAND()` 와 `ROW_NUMBER()`
+
 [Quiz 조회하기](https://haedal-uni.github.io/posts/Quiz-%EC%A1%B0%ED%9A%8C%ED%95%98%EA%B8%B0/)     
 
 <br><br>  
